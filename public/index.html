@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Sports League | Elo</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<main>
+
+    <nav>
+        <a href="/">Sports League</a>
+        <a href="/about">About</a>
+        <a href="/history">History</a>
+    </nav>
+
+    <h1>Elo Rating Calculator</h1>
+
+    <p>Calculate team ratings after a match.</p>
+
+    <form method="post" action="/calculate">
+
+        <label for="ratingA">Team A rating</label>
+
+        <input
+            id="ratingA"
+            name="ratingA"
+            type="number"
+            min="0"
+            max="4000"
+            step="any"
+            required
+            value="{{ratingA}}"
+        >
+
+        {{error_ratingA}}
+
+        <label for="ratingB">Team B rating</label>
+
+        <input
+            id="ratingB"
+            name="ratingB"
+            type="number"
+            min="0"
+            max="4000"
+            step="any"
+            required
+            value="{{ratingB}}"
+        >
+
+        {{error_ratingB}}
+
+        <label for="result">Match result</label>
+
+        <select id="result" name="result" required>
+
+            <option value="a" {{sel_a}}>
+                A wins
+            </option>
+
+            <option value="draw" {{sel_draw}}>
+                Draw
+            </option>
+
+            <option value="b" {{sel_b}}>
+                B wins
+            </option>
+
+        </select>
+
+        {{error_result}}
+
+        <label for="k">K-factor</label>
+
+        <select id="k" name="k" required>
+
+            <option value="16" {{sel_16}}>16</option>
+
+            <option value="24" {{sel_24}}>24</option>
+
+            <option value="32" {{sel_32}}>32</option>
+
+        </select>
+
+        {{error_k}}
+
+        <button type="submit">Calculate</button>
+
+    </form>
+
+    <footer>
+        Damir Seipenov · Student ID: REPLACE_WITH_ID
+    </footer>
+
+</main>
+
+</body>
+</html>
