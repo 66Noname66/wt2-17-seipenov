@@ -24,3 +24,14 @@ ES modules keep imports consistent. The calculator is pure and keeps full precis
 
 ## Before submission
 Replace REPLACE_WITH_ID in server.js, public/index.html and data/history.json. Capture your own screenshots of form, result, 400 page and Postman here. Review and modify the scaffold yourself, update AI_USAGE.md, and make at least six meaningful commits over several days on branch a1. Merge via PR and tag a1-final.
+
+## Screenshots
+![alt text](<Снимок экрана 2026-12-14 184516.png>)
+![alt text](<Снимок экрана 2026-12-14 183440.png>)
+![alt text](<Снимок экрана 2026-12-14 183539.png>)
+![alt text](<Снимок экрана 2026-12-14 183628.png>)
+![alt text](<Снимок экрана 2026-12-14 183741.png>)
+![alt text](<Снимок экрана 2026-12-14 183811.png>)
+![alt text](<Снимок экрана 2026-12-14 183845.png>)
+![alt text](<Снимок экрана 2026-12-14 183913.png>)
+![alt text](<Снимок экрана 2026-12-14 184016.png>)
