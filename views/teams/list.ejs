@@ -1,0 +1,13 @@
+<%- include('../partials/header') %>
+<div class="row"><h1>Teams <small><%= total %></small></h1><a class="btn" href="/teams/new">+ New team</a></div>
+<form class="row panel" action="/teams">
+<label>Search<input name="q" placeholder="Team, city or coach" value="<%= filters.q %>"></label>
+<% for(const [key,opts] of Object.entries({division:['',...divisions],sort:sorts,order:['desc','asc']})){ %>
+<label><%= key %><select name="<%= key %>"><% for(const v of opts){ %><option value="<%= v %>" <%= filters[key]===v?'selected':'' %>><%= v||'All' %></option><% } %></select></label><% } %>
+<input type="hidden" name="limit" value="<%= limit %>"><button>Apply</button><a href="/teams">Reset</a></form>
+<div class="panel"><% for(const t of teams){ %>
+<a class="team" href="/teams/<%= t.id %>"><strong><%= t.name %></strong><span><%= t.city %></span><span><%= t.division %></span><b><%= t.rating %> Elo</b></a>
+<% } if(!teams.length){ %>No teams on this page.<% } %></div>
+<div class="row"><% if(page>1){ %><a href="<%= link(page-1) %>">← Previous</a><% } %> Page <%= page %>
+<% if(page*limit<total){ %><a href="<%= link(page+1) %>">Next →</a><% } %></div>
+<%- include('../partials/footer') %>
