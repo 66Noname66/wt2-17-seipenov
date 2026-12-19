@@ -1,0 +1,12 @@
+<h1><%= heading %></h1>
+<form class="panel grid" action="<%= action %>" method="<%= form==='calculator'?'get':'post' %>">
+<% for(const [key,r] of Object.entries(schema)){ const value=values[key]??''; %>
+<label><%= r.label %>
+<% if(r.options){ %><select name="<%= key %>" required><option value="">Select</option>
+<% for(const opt of r.options){ %><option value="<%= opt %>" <%= value===opt?'selected':'' %>><%= opt %></option><% } %></select>
+<% }else if(r.type==='string'){ %>
+<input name="<%= key %>" required minlength="<%= r.min %>" maxlength="<%= r.max %>" value="<%= value %>">
+<% }else{ %>
+<input name="<%= key %>" required type="<%= r.type==='date'?'date':'number' %>" step="<%= r.type==='number'?'any':'1' %>" min="<%= r.min %>" max="<%= r.max %>" value="<%= value %>">
+<% } %><em><%= errors[key]||'' %></em></label><% } %>
+<button><%= form==='calculator'?'Calculate':'Save team' %></button></form>

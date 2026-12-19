@@ -1,0 +1,6 @@
+<%- include('../partials/header') %>
+<a href="/teams">← Teams</a><h1><%= team.name %></h1>
+<div class="panel"><% for(const [key,r] of Object.entries(schema)){ %><p class="row"><%= r.label %><strong><%= team[key] %></strong></p><% } %>
+<div class="row"><a class="btn" href="/teams/<%= team.id %>/edit">Edit team</a>
+<form action="/teams/<%= team.id %>/delete" method="post" onsubmit="return confirm('Delete this team?')"><button class="danger">Delete</button></form></div></div>
+<%- include('../partials/footer') %>

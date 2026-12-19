@@ -1,0 +1,4 @@
+<%- include('partials/header') %><%- include('partials/fields') %>
+<% if(output){ %><div class="panel"><strong><%= output.category %></strong>
+<% for(const side of ['A','B']){ %><p>Team <%= side %> · Expected score <%= output['expected'+side].toFixed(3) %> · New rating <%= output['newRating'+side].toFixed(2) %></p><% } %></div><% } %>
+<%- include('partials/footer') %>

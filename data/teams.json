@@ -1,0 +1,112 @@
+[
+  {
+    "id": "5070c016-4002-4aad-b8c4-0ecbb8065c52",
+    "name": "Steppe Falcons",
+    "city": "Astana",
+    "division": "Premier",
+    "rating": 1724,
+    "founded": "2001-05-12",
+    "coach": "Damir Seipenov",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "2ee0af72-823d-424b-b852-e474d58fc01b",
+    "name": "Caspian Waves",
+    "city": "Aktau",
+    "division": "First",
+    "rating": 1687,
+    "founded": "2002-05-12",
+    "coach": "Arman Omarov",
+    "createdAt": "2026-12-02T09:00:00.000Z",
+    "updatedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "16a80756-19a0-4aff-9f79-5965a3353b73",
+    "name": "Altai Bears",
+    "city": "Oskemen",
+    "division": "Premier",
+    "rating": 1650,
+    "founded": "2003-05-12",
+    "coach": "Ilya Kim",
+    "createdAt": "2026-12-03T09:00:00.000Z",
+    "updatedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "9ef3a2a9-3ae5-402f-b392-51fe55095ec0",
+    "name": "Arlan United",
+    "city": "Kokshetau",
+    "division": "Premier",
+    "rating": 1613,
+    "founded": "2004-05-12",
+    "coach": "Alex Lee",
+    "createdAt": "2026-12-04T09:00:00.000Z",
+    "updatedAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "b125bb59-d110-4e77-9ac3-8608e4475b48",
+    "name": "Jetisu Stars",
+    "city": "Taldykorgan",
+    "division": "First",
+    "rating": 1576,
+    "founded": "2005-05-12",
+    "coach": "Daniyar Ali",
+    "createdAt": "2026-12-05T09:00:00.000Z",
+    "updatedAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "e3925d2c-3e2d-46e2-bed5-e99e484ca029",
+    "name": "Saryarka Wolves",
+    "city": "Karaganda",
+    "division": "Premier",
+    "rating": 1539,
+    "founded": "2006-05-12",
+    "coach": "Timur Sadykov",
+    "createdAt": "2026-12-06T09:00:00.000Z",
+    "updatedAt": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "4b40545a-5522-4b5d-b1b8-f22deda40735",
+    "name": "Turan Lions",
+    "city": "Shymkent",
+    "division": "Premier",
+    "rating": 1502,
+    "founded": "2007-05-12",
+    "coach": "Murat Akimov",
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": "94e5d60d-967e-4fd1-98ca-14c7d26388a7",
+    "name": "Irtysh Eagles",
+    "city": "Pavlodar",
+    "division": "First",
+    "rating": 1465,
+    "founded": "2008-05-12",
+    "coach": "Askar Khan",
+    "createdAt": "2026-12-08T09:00:00.000Z",
+    "updatedAt": "2026-12-08T09:00:00.000Z"
+  },
+  {
+    "id": "8d92d874-a90f-414b-bb80-177b579842c0",
+    "name": "Alatau Lynx",
+    "city": "Almaty",
+    "division": "Premier",
+    "rating": 1428,
+    "founded": "2009-05-12",
+    "coach": "Alan Park",
+    "createdAt": "2026-12-09T09:00:00.000Z",
+    "updatedAt": "2026-12-09T09:00:00.000Z"
+  },
+  {
+    "id": "a855877a-d7c9-4f6e-9c5d-d9dc6043531d",
+    "name": "Tobol Rangers",
+    "city": "Kostanay",
+    "division": "Premier",
+    "rating": 1391,
+    "founded": "2010-05-12",
+    "coach": "Ruslan Toleu",
+    "createdAt": "2026-12-10T09:00:00.000Z",
+    "updatedAt": "2026-12-10T09:00:00.000Z"
+  }
+]
